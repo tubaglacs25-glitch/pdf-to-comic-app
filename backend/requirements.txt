@@ -1,0 +1,8 @@
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pymupdf==2.3
+python-dotenv==1.2.5
+google-genai==3.12.0
+pytest==9.2.0
+httpx==0.29.0

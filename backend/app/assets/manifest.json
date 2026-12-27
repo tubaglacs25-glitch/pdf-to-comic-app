@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "credits": "Character art: Open Peeps by Pablo Stanley (CC0, openpeeps.com). Backgrounds and props drawn for this app.",
+  "canvas": {
+    "width": 1200,
+    "height": 900
+  },
+  "defaults": {
+    "character": "mira",
+    "pose": "rest",
+    "expression": "neutral",
+    "background": "classroom",
+    "prop": "none",
+    "layout": "wide_single",
+    "bubble_style": "speech"
+  },
+  "characters": {
+    "mira": {
+      "name": "Mira",
+      "description": "Curious student with a dark top bun and a sage-green shirt.",
+      "poses": [
+        "rest",
+        "explain",
+        "point",
+        "notes"
+      ],
+      "default_pose": "rest"
+    },
+    "dev": {
+      "name": "Dev",
+      "description": "Steady friend with short dark hair and a terracotta shirt.",
+      "poses": [
+        "rest",
+        "explain",
+        "point",
+        "notes"
+      ],
+      "default_pose": "rest"
+    }
+  },
+  "poses": {
+    "rest": {
+      "label": "Resting",
+      "description": "Relaxed, arms down. Use for listening or a calm statement."
+    },
+    "explain": {
+      "label": "Explaining",
+      "description": "One hand out, palm up. Use when teaching a concept."
+    },
+    "point": {
+      "label": "Pointing up",
+      "description": "One finger raised. Use for a key rule, a warning or 'remember this'."
+    },
+    "notes": {
+      "label": "Reading notes",
+      "description": "Holds a sheet of paper. Use when quoting the book or checking a fact."
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "label": "Neutral",
+      "description": "Calm and content. The safe everyday face."
+    },
+    "happy": {
+      "label": "Happy",
+      "description": "A big open grin. Use for a win, a surprise or a fun fact."
+    },
+    "confused": {
+      "label": "Confused",
+      "description": "Worried frown with a sweat drop. Use for a common mistake or a tricky part."
+    }
+  },
+  "backgrounds": {
+    "classroom": {
+      "label": "Classroom",
+      "description": "A green chalkboard, a wall clock and a shelf of books."
+    },
+    "lab": {
+      "label": "Science lab",
+      "description": "A shelf of glassware, a molecule poster and a lab bench."
+    },
+    "library": {
+      "label": "Library",
+      "description": "A tall wooden bookcase packed with colourful books."
+    }
+  },
+  "props": {
+    "none": {
+      "label": "No prop",
+      "description": "Nothing extra in the scene."
+    },
+    "bulb": {
+      "label": "Light bulb",
+      "description": "A bright idea, a key insight or a light-bulb moment."
+    },
+    "book": {
+      "label": "Book",
+      "description": "A textbook, a definition or something quoted from the reading."
+    },
+    "flask": {
+      "label": "Lab flask",
+      "description": "An experiment, a chemical or a science lab topic."
+    }
+  },
+  "layouts": {
+    "wide_single": {
+      "label": "Wide single",
+      "description": "One character on the left with open space for bubbles on the right.",
+      "kind": "scene",
+      "slots": {
+        "character_1": {
+          "x": 0.04,
+          "y": 0.16,
+          "w": 0.5,
+          "h": 0.84
+        },
+        "bubble_1": {
+          "x": 0.56,
+          "y": 0.07,
+          "w": 0.39,
+          "h": 0.32
+        },
+        "bubble_2": {
+          "x": 0.6,
+          "y": 0.44,
+          "w": 0.35,
+          "h": 0.24
+        },
+        "prop": {
+          "x": 0.6,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.15
+        },
+        "caption": {
+          "x": 0.04,
+          "y": 0.84,
+          "w": 0.94,
+          "h": 0.12
+        }
+      }
+    },
+    "two_shot_left": {
+      "label": "Two shot, first character left",
+      "description": "Two characters facing each other with one bubble above each of them.",
+      "kind": "scene",
+      "slots": {
+        "character_1": {
+          "x": 0.01,
+          "y": 0.3,
+          "w": 0.45,
+          "h": 0.7
+        },
+        "character_2": {
+          "x": 0.54,
+          "y": 0.3,
+          "w": 0.45,
+          "h": 0.7
+        },
+        "bubble_1": {
+          "x": 0.03,
+          "y": 0.04,
+          "w": 0.4,
+          "h": 0.25
+        },
+        "bubble_2": {
+          "x": 0.57,
+          "y": 0.04,
+          "w": 0.4,
+          "h": 0.25
+        },
+        "prop": {
+          "x": 0.45,
+          "y": 0.04,
+          "w": 0.1,
+          "h": 0.133
+        },
+        "caption": {
+          "x": 0.03,
+          "y": 0.86,
+          "w": 0.94,
+          "h": 0.11
+        }
+      }
+    },
+    "two_shot_right": {
+      "label": "Two shot, first character right",
+      "description": "Two characters facing each other, first character on the right, one bubble above each of them.",
+      "kind": "scene",
+      "slots": {
+        "character_1": {
+          "x": 0.54,
+          "y": 0.3,
+          "w": 0.45,
+          "h": 0.7
+        },
+        "character_2": {
+          "x": 0.01,
+          "y": 0.3,
+          "w": 0.45,
+          "h": 0.7
+        },
+        "bubble_1": {
+          "x": 0.57,
+          "y": 0.04,
+          "w": 0.4,
+          "h": 0.25
+        },
+        "bubble_2": {
+          "x": 0.03,
+          "y": 0.04,
+          "w": 0.4,
+          "h": 0.25
+        },
+        "prop": {
+          "x": 0.45,
+          "y": 0.04,
+          "w": 0.1,
+          "h": 0.133
+        },
+        "caption": {
+          "x": 0.03,
+          "y": 0.86,
+          "w": 0.94,
+          "h": 0.11
+        }
+      }
+    },
+    "diagram_full": {
+      "label": "Diagram",
+      "description": "A big diagram card for processes and cycles, a caption underneath and a small presenter in the corner.",
+      "kind": "diagram",
+      "slots": {
+        "diagram": {
+          "x": 0.06,
+          "y": 0.06,
+          "w": 0.88,
+          "h": 0.62
+        },
+        "character_1": {
+          "x": 0.76,
+          "y": 0.6,
+          "w": 0.21,
+          "h": 0.4
+        },
+        "caption": {
+          "x": 0.06,
+          "y": 0.72,
+          "w": 0.68,
+          "h": 0.18
+        }
+      }
+    }
+  },
+  "bubble_styles": {
+    "speech": {
+      "label": "Speech bubble",
+      "description": "Words a character says out loud."
+    },
+    "thought": {
+      "label": "Thought bubble",
+      "description": "A character's inner thinking, not spoken."
+    },
+    "caption": {
+      "label": "Caption box",
+      "description": "The narrator setting the scene, taken from the book."
+    }
+  },
+  "files": {
+    "characters/mira/rest_neutral": {
+      "svg": "/assets/openpeeps/characters/mira/rest_neutral.svg",
+      "png": "/assets/openpeeps/characters/mira/rest_neutral.png"
+    },
+    "characters/mira/rest_happy": {
+      "svg": "/assets/openpeeps/characters/mira/rest_happy.svg",
+      "png": "/assets/openpeeps/characters/mira/rest_happy.png"
+    },
+    "characters/mira/rest_confused": {
+      "svg": "/assets/openpeeps/characters/mira/rest_confused.svg",
+      "png": "/assets/openpeeps/characters/mira/rest_confused.png"
+    },
+    "characters/mira/explain_neutral": {
+      "svg": "/assets/openpeeps/characters/mira/explain_neutral.svg",
+      "png": "/assets/openpeeps/characters/mira/explain_neutral.png"
+    },
+    "characters/mira/explain_happy": {
+      "svg": "/assets/openpeeps/characters/mira/explain_happy.svg",
+      "png": "/assets/openpeeps/characters/mira/explain_happy.png"
+    },
+    "characters/mira/explain_confused": {
+      "svg": "/assets/openpeeps/characters/mira/explain_confused.svg",
+      "png": "/assets/openpeeps/characters/mira/explain_confused.png"
+    },
+    "characters/mira/point_neutral": {
+      "svg": "/assets/openpeeps/characters/mira/point_neutral.svg",
+      "png": "/assets/openpeeps/characters/mira/point_neutral.png"
+    },
+    "characters/mira/point_happy": {
+      "svg": "/assets/openpeeps/characters/mira/point_happy.svg",
+      "png": "/assets/openpeeps/characters/mira/point_happy.png"
+    },
+    "characters/mira/point_confused": {
+      "svg": "/assets/openpeeps/characters/mira/point_confused.svg",
+      "png": "/assets/openpeeps/characters/mira/point_confused.png"
+    },
+    "characters/mira/notes_neutral": {
+      "svg": "/assets/openpeeps/characters/mira/notes_neutral.svg",
+      "png": "/assets/openpeeps/characters/mira/notes_neutral.png"
+    },
+    "characters/mira/notes_happy": {
+      "svg": "/assets/openpeeps/characters/mira/notes_happy.svg",
+      "png": "/assets/openpeeps/characters/mira/notes_happy.png"
+    },
+    "characters/mira/notes_confused": {
+      "svg": "/assets/openpeeps/characters/mira/notes_confused.svg",
+      "png": "/assets/openpeeps/characters/mira/notes_confused.png"
+    },
+    "characters/dev/rest_neutral": {
+      "svg": "/assets/openpeeps/characters/dev/rest_neutral.svg",
+      "png": "/assets/openpeeps/characters/dev/rest_neutral.png"
+    },
+    "characters/dev/rest_happy": {
+      "svg": "/assets/openpeeps/characters/dev/rest_happy.svg",
+      "png": "/assets/openpeeps/characters/dev/rest_happy.png"
+    },
+    "characters/dev/rest_confused": {
+      "svg": "/assets/openpeeps/characters/dev/rest_confused.svg",
+      "png": "/assets/openpeeps/characters/dev/rest_confused.png"
+    },
+    "characters/dev/explain_neutral": {
+      "svg": "/assets/openpeeps/characters/dev/explain_neutral.svg",
+      "png": "/assets/openpeeps/characters/dev/explain_neutral.png"
+    },
+    "characters/dev/explain_happy": {
+      "svg": "/assets/openpeeps/characters/dev/explain_happy.svg",
+      "png": "/assets/openpeeps/characters/dev/explain_happy.png"
+    },
+    "characters/dev/explain_confused": {
+      "svg": "/assets/openpeeps/characters/dev/explain_confused.svg",
+      "png": "/assets/openpeeps/characters/dev/explain_confused.png"
+    },
+    "characters/dev/point_neutral": {
+      "svg": "/assets/openpeeps/characters/dev/point_neutral.svg",
+      "png": "/assets/openpeeps/characters/dev/point_neutral.png"
+    },
+    "characters/dev/point_happy": {
+      "svg": "/assets/openpeeps/characters/dev/point_happy.svg",
+      "png": "/assets/openpeeps/characters/dev/point_happy.png"
+    },
+    "characters/dev/point_confused": {
+      "svg": "/assets/openpeeps/characters/dev/point_confused.svg",
+      "png": "/assets/openpeeps/characters/dev/point_confused.png"
+    },
+    "characters/dev/notes_neutral": {
+      "svg": "/assets/openpeeps/characters/dev/notes_neutral.svg",
+      "png": "/assets/openpeeps/characters/dev/notes_neutral.png"
+    },
+    "characters/dev/notes_happy": {
+      "svg": "/assets/openpeeps/characters/dev/notes_happy.svg",
+      "png": "/assets/openpeeps/characters/dev/notes_happy.png"
+    },
+    "characters/dev/notes_confused": {
+      "svg": "/assets/openpeeps/characters/dev/notes_confused.svg",
+      "png": "/assets/openpeeps/characters/dev/notes_confused.png"
+    },
+    "backgrounds/classroom": {
+      "svg": "/assets/openpeeps/backgrounds/classroom.svg",
+      "png": "/assets/openpeeps/backgrounds/classroom.png"
+    },
+    "backgrounds/lab": {
+      "svg": "/assets/openpeeps/backgrounds/lab.svg",
+      "png": "/assets/openpeeps/backgrounds/lab.png"
+    },
+    "backgrounds/library": {
+      "svg": "/assets/openpeeps/backgrounds/library.svg",
+      "png": "/assets/openpeeps/backgrounds/library.png"
+    },
+    "props/bulb": {
+      "svg": "/assets/openpeeps/props/bulb.svg",
+      "png": "/assets/openpeeps/props/bulb.png"
+    },
+    "props/book": {
+      "svg": "/assets/openpeeps/props/book.svg",
+      "png": "/assets/openpeeps/props/book.png"
+    },
+    "props/flask": {
+      "svg": "/assets/openpeeps/props/flask.svg",
+      "png": "/assets/openpeeps/props/flask.png"
+    }
+  }
+}
