@@ -53,7 +53,8 @@ class Settings:
 
     @classmethod
     def from_env(cls) -> "Settings":
-        raw_data_dir = os.getenv("DATA_DIR", "").strip() or "data"
+        default_data_dir = "/tmp/data" if os.getenv("VERCEL") else "data"
+        raw_data_dir = os.getenv("DATA_DIR", "").strip() or default_data_dir
         data_dir = Path(raw_data_dir).expanduser()
         if not data_dir.is_absolute():
             data_dir = (BACKEND_DIR / data_dir).resolve()
@@ -61,10 +62,15 @@ class Settings:
             "ALLOWED_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000"
         )
         origins = [origin.strip() for origin in raw_origins.split(",") if origin.strip()]
-        # Share links are built from FRONTEND_BASE_URL; when it is unset, the
-        # first allowed origin is the web app's own URL.
+        # Share links are built from FRONTEND_BASE_URL; when it is unset, fall back
+        # to the Vercel deployment URL or the first allowed origin.
+        vercel_url = (
+            os.getenv("VERCEL_PROJECT_PRODUCTION_URL", "").strip()
+            or os.getenv("VERCEL_URL", "").strip()
+        )
         frontend_base = (
             os.getenv("FRONTEND_BASE_URL", "").strip().rstrip("/")
+            or (f"https://{vercel_url}" if vercel_url else "")
             or (origins[0] if origins else "")
             or "http://localhost:3000"
         )
